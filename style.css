@@ -1,0 +1,401 @@
+@import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins", sans-serif;
+}
+
+body {
+  background-color: black;
+}
+
+.main {
+  background-image: url(./images/background.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: max(1000px, 100vw);
+  height: auto;
+  height: 70vh;
+  position: relative;
+}
+
+.main .box {
+  height: 70vh;
+  width: 100%;
+  opacity: 0.77;
+  background-color: black;
+  position: absolute;
+  top: 0;
+  color: white;
+}
+
+nav {
+  max-width: 60vw;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100px;
+}
+
+nav img {
+  color: red;
+  width: 9.25rem;
+  height: 2.5rem;
+  position: relative;
+  z-index: 10;
+}
+
+nav button {
+  position: relative;
+  z-index: 10;
+}
+
+.hero {
+  height: calc(100% - 100px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  position: relative;
+  font-family: "Martel sans", sans-serif;
+  gap: 23px;
+  padding: 0 30px;
+}
+
+.hero > :nth-child(1) {
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 125%;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.hero > :nth-child(2) {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+.hero > :nth-child(3) {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 2;
+  text-align: center;
+}
+
+.seperation {
+  height: 11px;
+  background-color: rgb(46, 44, 44);
+}
+
+.btn {
+  font-family:
+    "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+  padding: 3px 8px;
+  font-weight: bold;
+  color: white;
+  background-color: rgba(128, 128, 128, 0.3);
+  border: 1px solid white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-lang {
+  padding: 8px 10px;
+}
+
+.btn-red-sm {
+  background-color: red;
+  color: white;
+  padding: 8px 10px;
+}
+
+.btn-red {
+  background-color: red;
+  color: white;
+  padding: 14px 30px;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+.hero-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.main input {
+  padding: 16px;
+  width: 300px;
+  max-width: 90%;
+  font-size: 15px;
+  border-radius: 5px;
+  background: rgba(22, 22, 22, 0.7);
+  border: 1px solid rgba(22, 22, 22, 0.5);
+  border-radius: 0.25rem;
+  border-width: 0.0625rem;
+  border-color: rgba(128, 128, 128, 0.7);
+  font-weight: 400;
+  color: white;
+}
+
+.first {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 70vw;
+  margin: auto;
+  color: white;
+}
+
+.sec-img {
+  position: relative;
+}
+
+.sec-img img {
+  width: 100%;
+  max-width: 555px;
+  position: relative;
+  z-index: 10;
+}
+
+.sec-img video {
+  width: 100%;
+  max-width: 555px;
+  position: absolute;
+  top: 20%;
+  left: 0;
+}
+
+section.first > div {
+  display: flex;
+  flex-direction: column;
+  padding: 34px 0;
+}
+
+section.first > div :nth-child(1) {
+  font-size: 48px;
+  font-weight: bolder;
+}
+
+section.first > div :nth-child(2) {
+  font-size: 24px;
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 48px;
+}
+
+.faq {
+  background: black;
+  color: white;
+  padding: 34px;
+}
+
+.faq-box:hover {
+  background-color: #414141;
+  color: white;
+  transition-duration: 250ms;
+}
+
+.faq-box {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(45, 45, 45);
+  color: rgb(255, 255, 255);
+  padding: 34px;
+  max-width: 60vw;
+  margin: 24px auto;
+  cursor: pointer;
+  font-size: 24px;
+  transition: all 1s ease-out;
+}
+
+.hro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  margin: 55px 0 28px 0;
+}
+
+footer {
+  color: white;
+  max-width: 60vw;
+  margin: auto;
+  padding: 60px;
+}
+
+footer .questions {
+  padding: 34px 0;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  color: white;
+}
+
+@media screen and (max-width: 1024px) {
+  nav {
+    max-width: 90vw;
+  }
+
+  .first {
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .sec-img img,
+  .sec-img video {
+    width: 400px;
+  }
+
+  .hero > :nth-child(1) {
+    font-size: 40px;
+  }
+
+  .hero > :nth-child(2) {
+    font-size: 18px;
+  }
+
+  .hero > :nth-child(3) {
+    font-size: 16px;
+  }
+
+  .faq h2 {
+    font-size: 36px;
+  }
+
+  footer {
+    max-width: 90vw;
+  }
+
+  .footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    gap: 15px;
+  }
+
+  .hero > :nth-child(1) {
+    font-size: 28px;
+  }
+
+  .hero > :nth-child(2),
+  .hero > :nth-child(3) {
+    font-size: 16px;
+  }
+
+  .hero-btn {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-btn input {
+    width: 90%;
+    padding: 14px;
+  }
+
+  .btn-red {
+    width: 90%;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .sec-img img,
+  .sec-img video {
+    width: 300px;
+  }
+
+  section.first > div :nth-child(1) {
+    font-size: 28px;
+  }
+
+  section.first > div :nth-child(2) {
+    font-size: 16px;
+  }
+
+  .faq-box {
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  .footer-item {
+    align-items: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  nav img {
+    width: 7rem;
+  }
+
+  .btn {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+
+  .hero > :nth-child(1) {
+    font-size: 22px;
+  }
+
+  .hero > :nth-child(2),
+  .hero > :nth-child(3) {
+    font-size: 14px;
+  }
+
+  .sec-img img,
+  .sec-img video {
+    width: 250px;
+  }
+
+  .faq h2 {
+    font-size: 24px;
+  }
+
+  .footer {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-item {
+    align-items: center;
+  }
+}
+
+.footer a {
+  font-size: 14px;
+  color: white;
+}
+
+.footer-item {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.hero-btn input {
+  padding: 16px;
+  width: 300px;
+  max-width: 90%;
+  font-size: 15px;
+  border-radius: 5px;
+  background: rgba(22, 22, 22, 0.7);
+  border: 1px solid rgba(22, 22, 22, 0.5);
+  border-radius: 0.25rem;
+  border-width: 0.0625rem;
+  border-color: rgba(128, 128, 128, 0.7);
+  font-weight: 400;
+  color: white;
+}
